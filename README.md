@@ -4,7 +4,7 @@
 
 I'm a mechanical engineer from TOBB ETÜ. Most of what I build is about getting robots to move without falling over: a 12-DoF biped we made from scratch, a robot arm, a drone swarm and a rocket that tries to land on its own. I usually start in MATLAB or MuJoCo and then move to real hardware.
 
-Right now I'm finishing my internship at MAN Türkiye and looking for a master's position in robotics and control.
+
 
 <a href="https://www.linkedin.com/in/giray-cevher-eser-b4a256225/"><img src="https://img.shields.io/badge/LinkedIn-1a7f37?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
