@@ -2,7 +2,7 @@
 
 ### Hi, I'm Giray
 
-I'm a mechanical engineer from TOBB ETÜ. Most of what I build is about getting robots to move without falling over: a 12-DoF biped we made from scratch, a robot arm, a drone swarm and a rocket that tries to land on its own. I usually start in MATLAB or MuJoCo and then move to real hardware.
+I'm a mechanical engineer from TOBB ETÜ. Most of what I build is about getting robots to move without falling over: a 12-DoF biped we made from scratch, a robot arm, a MALE UAV design and a rocket that tries to land on its own. I usually start in MATLAB or MuJoCo and then move to real hardware.
 
 
 
@@ -30,7 +30,7 @@ We split the controller into an offline gait planner and an online push-recovery
 <td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12-DoF-Bipedal-Robot/main/assets/wbc_spin.gif" width="100%"/><br/><sub>Turning in place</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/Drone-Swarm-Simulation/main/docs/swarm_quadrotor.gif" width="100%"/><br/><sub>Quadrotor swarm in MuJoCo</sub></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/Male-UAV-Design/main/flight_dynamics/results/media/male_uav_mission.gif" width="100%"/><br/><sub>MALE UAV flying its mission with an autopilot</sub></td>
 <td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/2D-Robotic-Arm-Simulation/main/Robot_Arm_Sm.gif" width="100%"/><br/><sub>2-DOF arm with computed torque control</sub></td>
 </tr>
 </table>
@@ -41,7 +41,7 @@ We split the controller into an offline gait planner and an online push-recovery
 
 <a href="https://github.com/giraycevher/12-DoF-Bipedal-Robot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=12-DoF-Bipedal-Robot&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="12-DoF Bipedal Robot"/></a>
 <a href="https://github.com/giraycevher/2D-Robotic-Arm-Simulation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=2D-Robotic-Arm-Simulation&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="2D Robotic Arm Simulation"/></a>
-<a href="https://github.com/giraycevher/Drone-Swarm-Simulation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=Drone-Swarm-Simulation&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="Drone Swarm Simulation"/></a>
+<a href="https://github.com/giraycevher/Male-UAV-Design"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=Male-UAV-Design&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="Male UAV Design"/></a>
 <a href="https://github.com/giraycevher/VTOL-Pneumatic-Rocket"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=VTOL-Pneumatic-Rocket&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="VTOL Pneumatic Rocket"/></a>
 
 <br/>
