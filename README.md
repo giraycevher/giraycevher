@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=140&color=1a7f37&text=Giray%20Cevher%20Eser&fontColor=ffffff&fontSize=40&fontAlignY=45&desc=robotics%20%C2%B7%20control%20%C2%B7%20legged%20robots&descAlignY=72&descSize=16" alt="Giray Cevher Eser"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=140&color=1a7f37&text=Giray%20Cevher%20Eser&fontColor=ffffff&fontSize=40&fontAlignY=45&desc=Robotics%20%C2%B7%20Control%20%C2%B7%20legged%20robots&descAlignY=72&descSize=16" alt="Giray Cevher Eser"/>
 
 ### Hi, I'm Giray
 
