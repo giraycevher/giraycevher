@@ -12,9 +12,10 @@ I'm a mechanical engineer from TOBB ETÜ. Most of what I build is about getting 
 
 #### Paper
 
-**Development of Model Predictive Controlled 12-DoF Bipedal Robot** — UMTIK 2026, Istanbul
+**Development of Model Predictive Controlled 12-DoF Bipedal Robot: A Two-Phase Control Architecture Tailored for Low-Budget Bipedal Systems**<br/>
+H. Ö. Ünver, B. Lotfi, G. C. Eser, O. Ecevit. UMTIK 2026, Istanbul.
 
-We split the controller into an offline gait planner and an online push-recovery layer, so the whole thing fits on a Teensy 4.1.
+We presented this at UMTIK 2026. My part was the simulation and the walking control. The idea was to split the controller into an offline gait planner and an online push-recovery layer, so it can run on a Teensy 4.1. The code is in [12dof-biped](https://github.com/giraycevher/12dof-biped).
 
 <br/>
 
