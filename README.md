@@ -22,12 +22,12 @@ We split the controller into an offline gait planner and an online push-recovery
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12-DoF-Bipedal-Robot/main/assets/rough_terrain_walk.gif" width="100%"/><br/><sub>Biped walking on rough terrain</sub></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12-DoF-Bipedal-Robot/main/assets/wbc_push.gif" width="100%"/><br/><sub>Recovering from a push with whole-body control</sub></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12dof-biped/main/assets/rough_terrain_walk.gif" width="100%"/><br/><sub>Biped walking on rough terrain</sub></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12dof-biped/main/assets/wbc_push.gif" width="100%"/><br/><sub>Recovering from a push with whole-body control</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12-DoF-Bipedal-Robot/main/assets/wbc_square.gif" width="100%"/><br/><sub>Following a square path</sub></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12-DoF-Bipedal-Robot/main/assets/wbc_spin.gif" width="100%"/><br/><sub>Turning in place</sub></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12dof-biped/main/assets/wbc_square.gif" width="100%"/><br/><sub>Following a square path</sub></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/12dof-biped/main/assets/wbc_spin.gif" width="100%"/><br/><sub>Turning in place</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/Male-UAV-Design/main/flight_dynamics/results/media/male_uav_mission.gif" width="100%"/><br/><sub>MALE UAV flying its mission with an autopilot</sub></td>
@@ -39,7 +39,7 @@ We split the controller into an offline gait planner and an online push-recovery
 
 #### Projects
 
-<a href="https://github.com/giraycevher/12-DoF-Bipedal-Robot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=12-DoF-Bipedal-Robot&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="12-DoF Bipedal Robot"/></a>
+<a href="https://github.com/giraycevher/12dof-biped"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=12dof-biped&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="12-DoF Bipedal Robot"/></a>
 <a href="https://github.com/giraycevher/2D-Robotic-Arm-Simulation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=2D-Robotic-Arm-Simulation&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="2D Robotic Arm Simulation"/></a>
 <a href="https://github.com/giraycevher/Male-UAV-Design"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=Male-UAV-Design&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="Male UAV Design"/></a>
 <a href="https://github.com/giraycevher/VTOL-Pneumatic-Rocket"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=VTOL-Pneumatic-Rocket&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="VTOL Pneumatic Rocket"/></a>
