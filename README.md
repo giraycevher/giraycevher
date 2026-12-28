@@ -32,7 +32,7 @@ We presented this at UMTIK 2026. My part was the simulation and the walking cont
 </tr>
 <tr>
 <td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/Male-UAV-Design/main/flight_dynamics/results/media/male_uav_mission.gif" width="100%"/><br/><sub>MALE UAV flying its mission with an autopilot</sub></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/giraycevher/2D-Robotic-Arm-Simulation/main/Robot_Arm_Sm.gif" width="100%"/><br/><sub>2-DOF arm with computed torque control</sub></td>
+<td width="50%"><a href="https://github.com/giraycevher/2DoF-Robot-Arm-Simscape"><img src="assets/2dof-arm-cad.gif" width="100%"/></a><br/><sub>2-DoF arm in Simscape Multibody with CAD parts, computed torque + PID</sub></td>
 </tr>
 </table>
 
