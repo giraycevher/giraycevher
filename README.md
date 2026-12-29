@@ -6,6 +6,7 @@ I'm a mechanical engineer from TOBB ETÜ. Most of what I build is about getting 
 
 
 
+<a href="https://giraycevher.github.io"><img src="https://img.shields.io/badge/Portfolio-giraycevher.github.io-1a7f37?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio website"/></a>
 <a href="https://www.linkedin.com/in/giray-cevher-eser-b4a256225/"><img src="https://img.shields.io/badge/LinkedIn-1a7f37?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/>
