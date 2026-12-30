@@ -42,9 +42,9 @@ We presented this at UMTIK 2026. My part was the simulation and the walking cont
 #### Projects
 
 <a href="https://github.com/giraycevher/12dof-biped"><img width="49%" src="assets/12dof-biped-card.svg" alt="12-DoF Bipedal Robot"/></a>
-<a href="https://github.com/giraycevher/2D-Robotic-Arm-Simulation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=2D-Robotic-Arm-Simulation&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="2D Robotic Arm Simulation"/></a>
-<a href="https://github.com/giraycevher/Male-UAV-Design"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=Male-UAV-Design&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="Male UAV Design"/></a>
-<a href="https://github.com/giraycevher/VTOL-Pneumatic-Rocket"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=giraycevher&repo=VTOL-Pneumatic-Rocket&hide_border=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f" alt="VTOL Pneumatic Rocket"/></a>
+<a href="https://github.com/giraycevher/2D-Robotic-Arm-Simulation"><img width="49%" src="assets/2d-robotic-arm-card.svg" alt="2D Robotic Arm Simulation"/></a>
+<a href="https://github.com/giraycevher/Male-UAV-Design"><img width="49%" src="assets/male-uav-design-card.svg" alt="Male UAV Design"/></a>
+<a href="https://github.com/giraycevher/VTOL-Pneumatic-Rocket"><img width="49%" src="assets/vtol-pneumatic-rocket-card.svg" alt="VTOL Pneumatic Rocket"/></a>
 
 <br/>
 
